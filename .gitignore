@@ -1,0 +1,10 @@
+# Ignorar ambiente virtual em qualquer subpasta
+venv/
+**/venv/
+InMoov_Physical_AI/venv/
+
+# Arquivos temporários do Python e do sistema
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
