@@ -25,3 +25,6 @@ Gêmeo Digital da mão robótica InMoov no CoppeliaSim, teleoperado via visão c
 1. Execute o script principal:
 
     python InMoov_Physical_AI/digital_twin_completo.py
+
+    ## Integração Física — Sim-to-Real (Branch `feat/integracao-mao-fisica`)
+Os arquivos `InMoov_Physical_AI/inmoov_sim_to_real.py` e `firmware/inmoov_hand_firmware/inmoov_hand_firmware.ino` implementam a ponte Serial USB (115200 baud) para acionamento dos 5 servomotores com filtro exponencial (EMA) e calibração individual por dedo. O módulo foi validado em compilação e execução sem hardware, aguardando calibração mecânica e testes em bancada com o Arduino.
